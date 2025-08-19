@@ -1,0 +1,30 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"terminal.integrated.profiles.linux": {
+      "bash": {
+        "path": "bash",
+        "icon": "terminal-bash",
+        "args": ["--init-file", "./tools/setup.sh"],
+      },
+    },
+    "terminal.integrated.profiles.osx": {
+      "zsh": {
+        "path": "/bin/zsh",
+        "args": ["-l", "-i", "./tools/setup.sh"],
+      },
+		},
+		"editor.tabSize": 2,
+		"editor.mouseWheelZoom": true,
+    "editor.formatOnSave": true,
+
+    "editor.codeActionsOnSave": {
+      "source.fixAll.eslint": "always",
+    },
+    "eslint.validate": ["javascript", "typescript"],
+	}
+}
